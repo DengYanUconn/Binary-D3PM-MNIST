@@ -69,15 +69,15 @@ The negative ELBO is a Monte Carlo estimate of a variational upper bound on NLL 
 
 ### Generated samples
 
-![64 generated binary MNIST samples reported at epoch 20](reported_results/generated_digits.png)
+![64 generated binary MNIST samples reported at epoch 20](generated_digits.png)
 
 ### Training performance
 
-![Reported loss curves; auxiliary BCE weighted by 0.01](reported_results/training_loss.png)
+![Reported loss curves; auxiliary BCE weighted by 0.01](training_loss.png)
 
 ### Denoising performance
 
-![Reported denoising curves and baselines](reported_results/denoising_performance.png)
+![Reported denoising curves and baselines](denoising_performance.png)
 
 The model learns useful denoising behavior at low and moderate noise. At high noise, clean-image reconstruction is uncertain: overall pixel accuracy can remain high due to background imbalance, while foreground F1 falls. This does not directly measure unconditional generation quality. Many generated digits are recognizable, but some remain ambiguous. No external generative baseline or ablation study was reported.
 
